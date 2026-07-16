@@ -13,7 +13,7 @@
  */
 
 define('DB_HOST', 'localhost');
-define('DB_NAME', 'sanitasi_ciptomulyo');
+define('DB_NAME', 'ciptomulyo');
 define('DB_USER', 'root');
 define('DB_PASS', '');
 
